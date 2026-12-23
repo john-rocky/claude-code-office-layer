@@ -3,7 +3,7 @@
 > This file is the **single source of truth** for what is done and what remains.
 > Updated incrementally: terse, dated, scannable.
 
-Source spec: `~/Downloads/claude_code_office_layer_full_spec_oss_first.md` (revised
+Source spec: `claude_code_office_layer_full_spec_oss_first.md` (revised
 2026-05-17 to add §17 OSS-first policy).
 
 ---
@@ -43,7 +43,7 @@ Spec §13 Phase 0. Goal: prove the round-trip.
    ```bash
    pip install -e .
    office-layer status
-   office-layer workspace add ~/Downloads/claude-code-office-layer/examples/sample_workspace --name samples
+   office-layer workspace add examples/sample_workspace --name samples
    office-layer index <workspace_id>
    office-layer search "テスト" --workspace <workspace_id>
    ```

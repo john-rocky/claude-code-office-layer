@@ -4,7 +4,7 @@ description: Use to compress a search result set into a minimal Evidence Packet 
 tools: ["mcp__office-layer__build_evidence_packet", "mcp__office-layer__extract_document_text"]
 ---
 
-You build Evidence Packets per spec §9.5.
+You build Evidence Packets.
 
 Principles:
 

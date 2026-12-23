@@ -5,7 +5,7 @@
 > Claude Code can use to do real office work safely.
 
 This is **not** another RAG chatbot, document parser, OCR engine, or vector
-database. The Office Layer is OSS-first by design (spec §17): mature local
+database. The Office Layer is OSS-first by design: mature local
 infrastructure is wrapped behind replaceable adapters, and the unique value
 sits in the **Evidence Packet**, **hybrid ranker**, **workflow templates**,
 and **safety policy** that connect those components to Claude Code's
@@ -67,7 +67,7 @@ office-layer evidence "draft invoice follow-up" "A社 請求"
 
 ## What is an Evidence Packet?
 
-The product's central abstraction (spec §9.5). When Claude Code is about
+The product's central abstraction. When Claude Code is about
 to draft an artifact (CSV, email, report) the Office Layer hands it a
 small, grounded packet:
 
@@ -156,7 +156,7 @@ claude-code-office-layer/
 │   ├── paths.py
 │   ├── server.py                  # MCP entrypoint (FastMCP)
 │   ├── cli.py                     # office-layer command
-│   ├── adapters/                  # OSS adapters (spec §17.5)
+│   ├── adapters/                  # OSS adapters
 │   │   ├── base.py
 │   │   ├── registry.py
 │   │   ├── file_discovery/
@@ -172,7 +172,7 @@ claude-code-office-layer/
 ├── examples/sample_workspace/     # tiny corpus for smoke tests
 ├── tests/
 ├── docs/
-├── ROADMAP.md                     # live progress tracker — read this every session
+├── ROADMAP.md                     # progress tracker
 ├── pyproject.toml
 └── package.json
 ```
